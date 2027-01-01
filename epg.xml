@@ -11534,6 +11534,213 @@
     </rating>
     <icon src="https://sund-images.sunnxt.com/epg-images/01012027/2b64a542-82b6-4b63-900a-3c88cada463b_43_6_Panchatantra_Nethi_Kathalu_PANCHAA1.jpg"/>
   </programme>
+  <programme start="20270103000000 +0530" stop="20270103010000 +0530" channel="sun194346">
+    <title lang="te">Shakthimaan</title>
+    <desc lang="te">Shakthimaan</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/3642f89a-dade-4266-b45f-e67dda71073b_Image5_43_6_Shakthimaan_SHAKTHIMAAN.jpg"/>
+  </programme>
+  <programme start="20270103010000 +0530" stop="20270103020000 +0530" channel="sun194346">
+    <title lang="te">Panda Mariyu Rooster Saahasalu</title>
+    <desc lang="te">Panda Mariyu Rooster Saahasalu</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/4118a6ae-6362-4e2e-8b40-eb41fe250c27_Image5_43_6_Panda_Mariyu_Rooster_Saahasalu_pnadakuh1.jpg"/>
+  </programme>
+  <programme start="20270103020000 +0530" stop="20270103040000 +0530" channel="sun194346">
+    <title lang="te">Danger Mouse</title>
+    <desc lang="te">Danger Mouse</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/1f2f36ff-47f6-4834-8c63-c1bf75e11e78_43_6_Danger_Mouse_dangera1.jpg"/>
+  </programme>
+  <programme start="20270103040000 +0530" stop="20270103060000 +0530" channel="sun194346">
+    <title lang="te">Sabhash Bhola</title>
+    <desc lang="te">Sabhash Bhola</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/b9479f7f-ba12-4642-8bd2-8681bb9dbbbb_Image5_43_6_Sabhash_Bhola_sabasbolu1.jpg"/>
+  </programme>
+  <programme start="20270103060000 +0530" stop="20270103060100 +0530" channel="sun194346">
+    <title lang="te">KushiTV - Wake Up Music ID</title>
+    <desc lang="te">KushiTV - Wake Up Music ID</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/e8ccd49f-3448-410c-8872-df346d410966_43_6_Wake_Up_Music_ID_wake.jpg"/>
+  </programme>
+  <programme start="20270103060100 +0530" stop="20270103070000 +0530" channel="sun194346">
+    <title lang="te">Little  Krishna</title>
+    <desc lang="te">Little  Krishna</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/693e0985-f3e5-46a2-b603-3a35648523fe_43_6_Little__Krishna_43_6_Little_Krishna_Littlekrishna1.jpg"/>
+  </programme>
+  <programme start="20270103070000 +0530" stop="20270103070500 +0530" channel="sun194346">
+    <title lang="te">Happy Birthday</title>
+    <desc lang="te">Happy Birthday</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/587515cf-086f-4ff0-a556-56d76b52172b_43_6_Happy_Birthday_HAPPPYA1.jpg"/>
+  </programme>
+  <programme start="20270103070500 +0530" stop="20270103080000 +0530" channel="sun194346">
+    <title lang="te">Super Singhoo</title>
+    <desc lang="te">Super Singhoo</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/7f63f677-c321-49ee-9f17-bfafd1c027cf_Image5_43_6_Super_Singhoo_singookushi.jpg"/>
+  </programme>
+  <programme start="20270103080000 +0530" stop="20270103090000 +0530" channel="sun194346">
+    <title lang="te">Little Hakka</title>
+    <desc lang="te">Little Hakka</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/8f575ccd-6ea8-48e0-b380-344e7166a0da_Image5_43_6_Little_Hakka_litthacvr.jpg"/>
+  </programme>
+  <programme start="20270103090000 +0530" stop="20270103100000 +0530" channel="sun194346">
+    <title lang="te">Akira Mariyu Mowgli The Junglebook Sahasalu</title>
+    <desc lang="te">Akira Mariyu Mowgli The Junglebook Sahasalu</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/44f88ce4-6b00-4011-babb-068ceae4fb1b_Image5_43_6_Akira_Mariyu_Mowgli_The_Junglebook_Sahasalu_jung1.jpg"/>
+  </programme>
+  <programme start="20270103100000 +0530" stop="20270103120000 +0530" channel="sun194346">
+    <title lang="te">Little Hakka</title>
+    <desc lang="te">Little Hakka</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/f06dcac4-cbd5-44f5-9b81-8d7760369e0a_Image5_43_6_Little_Hakka_litthacvr.jpg"/>
+  </programme>
+  <programme start="20270103120000 +0530" stop="20270103130000 +0530" channel="sun194346">
+    <title lang="te">Little Krishna</title>
+    <desc lang="te">Little Krishna</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/9b1a7481-c70e-4346-8ddb-1f2f990f42d4_43_6_Little_Krishna_Littlekrishna1.jpg"/>
+  </programme>
+  <programme start="20270103130000 +0530" stop="20270103130500 +0530" channel="sun194346">
+    <title lang="te">Happy Birthday</title>
+    <desc lang="te">Happy Birthday</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/d57a12e6-0be3-4a25-8f06-348a3e3b0159_43_6_Happy_Birthday_HAPPPYA1.jpg"/>
+  </programme>
+  <programme start="20270103130500 +0530" stop="20270103140000 +0530" channel="sun194346">
+    <title lang="te">Little  Krishna</title>
+    <desc lang="te">Little  Krishna</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/2a649899-4133-45d1-86ff-20cf369a25af_43_6_Little__Krishna_43_6_Little_Krishna_Littlekrishna1.jpg"/>
+  </programme>
+  <programme start="20270103140000 +0530" stop="20270103150000 +0530" channel="sun194346">
+    <title lang="te">Panda Mariyu Rooster Saahasalu</title>
+    <desc lang="te">Panda Mariyu Rooster Saahasalu</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/ac8bf5d1-e0e9-42d8-8f00-d30ebe37f8e9_Image5_43_6_Panda_Mariyu_Rooster_Saahasalu_pnadakuh1.jpg"/>
+  </programme>
+  <programme start="20270103150000 +0530" stop="20270103160000 +0530" channel="sun194346">
+    <title lang="te">Heidi</title>
+    <desc lang="te">Heidi</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/3513e887-09cd-4728-be8e-f38fa31f7c3f_43_6_Heidi_Heidia1.jpg"/>
+  </programme>
+  <programme start="20270103160000 +0530" stop="20270103170000 +0530" channel="sun194346">
+    <title lang="te">Akira Mariyu Mowgli The Junglebook Sahasalu</title>
+    <desc lang="te">Akira Mariyu Mowgli The Junglebook Sahasalu</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/f6f22305-f917-4cb2-8091-f226b156b1c8_Image5_43_6_Akira_Mariyu_Mowgli_The_Junglebook_Sahasalu_jung1.jpg"/>
+  </programme>
+  <programme start="20270103170000 +0530" stop="20270103180000 +0530" channel="sun194346">
+    <title lang="te">Little Krishna</title>
+    <desc lang="te">Little Krishna</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/bdb80208-a80f-4025-9428-0290797e8fef_43_6_Little_Krishna_Littlekrishna1.jpg"/>
+  </programme>
+  <programme start="20270103180000 +0530" stop="20270103190000 +0530" channel="sun194346">
+    <title lang="te">Super Singhoo</title>
+    <desc lang="te">Super Singhoo</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/e5279c1b-117f-4f77-8134-469f5828955e_Image5_43_6_Super_Singhoo_singookushi.jpg"/>
+  </programme>
+  <programme start="20270103190000 +0530" stop="20270103200000 +0530" channel="sun194346">
+    <title lang="te">Maha Ganesha</title>
+    <desc lang="te">Maha Ganesha</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/78bb2963-aeef-41c0-9a5c-e0b37d659bcc_43_6_Maha_Ganesha_mahagaen1.jpg"/>
+  </programme>
+  <programme start="20270103200000 +0530" stop="20270103210000 +0530" channel="sun194346">
+    <title lang="te">Panda Mariyu Rooster Saahasalu</title>
+    <desc lang="te">Panda Mariyu Rooster Saahasalu</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/762985d6-c6ff-416c-8db1-f5d51d9a3959_Image5_43_6_Panda_Mariyu_Rooster_Saahasalu_pnadakuh1.jpg"/>
+  </programme>
+  <programme start="20270103210000 +0530" stop="20270103230000 +0530" channel="sun194346">
+    <title lang="te">Heidi</title>
+    <desc lang="te">Heidi</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/24d2573e-5451-4d3d-b5f5-12d0d72ec97e_43_6_Heidi_Heidia1.jpg"/>
+  </programme>
+  <programme start="20270103230000 +0530" stop="20270103235900 +0530" channel="sun194346">
+    <title lang="te">Glorias House</title>
+    <desc lang="te">Glorias House</desc>
+    <category lang="en">Kids</category>
+    <rating system="IN">
+      <value>U</value>
+    </rating>
+    <icon src="https://sund-images.sunnxt.com/epg-images/01012027/5ef46e68-44a6-442f-a3ec-bb5297932048_43_6_Glorias_House_GLORIAA1.jpg"/>
+  </programme>
   <programme start="20270101000000 +0530" stop="20270101003000 +0530" channel="sun200729">
     <title lang="te">CINE VARADHI</title>
     <desc lang="te">CINE VARADHI</desc>
